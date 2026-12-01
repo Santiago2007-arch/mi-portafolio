@@ -116,3 +116,21 @@ a {
   color: var(--suave);
   font-size: 0.9rem;
 }
+
+/* Habilidades y enlaces de proyectos */
+.habilidades-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.habilidades-grid ul { padding-left: 1.4rem; margin-top: .5rem; }
+.enlace-codigo { display: inline-block; margin-top: 1rem; font-weight: 700; }
+.footer a { color: var(--texto); }
+html { scroll-behavior: smooth; }
+.seccion { scroll-margin-top: 90px; }
+@media (max-width: 600px) {
+  .nav { flex-direction: column; gap: .8rem; padding: 1rem 4%; }
+  .nav ul { justify-content: center; flex-wrap: wrap; gap: .55rem 1rem; }
+  .nav a { font-size: .9rem; }
+  .hero { min-height: 42vh; padding: 2rem 5%; }
+  .seccion { padding: 2.5rem 5%; scroll-margin-top: 140px; }
+  .grid, .habilidades-grid { grid-template-columns: 1fr; }
+  .tarjeta { min-width: 0; overflow-wrap: anywhere; }
+  .contacto { overflow-wrap: anywhere; }
+}
