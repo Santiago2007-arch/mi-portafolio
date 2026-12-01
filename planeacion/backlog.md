@@ -93,20 +93,16 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 
 ---
 
-## HU-06 · (RETO) Escribe tu propia historia
+## HU-06 · Botón para volver al inicio
 
-<!-- TODO (RETO): reemplaza el título y escribe tu propia historia de usuario.
-     Debe tener: Historia (Como / quiero / para), Etiquetas, Estimación,
-     mínimo 3 criterios Dado / cuando / entonces y el número de su issue.
-     Ideas: botón "volver arriba", modo oscuro, descargar hoja de vida,
-     formulario de contacto, foto de perfil, sección de estudios. -->
+**Historia:** Como visitante del portafolio, quiero un botón para volver al inicio de la página, para regresar fácilmente al menú después de revisar los proyectos.
 
-**Historia:** TODO
-
-**Etiquetas:** TODO · **Estimación:** TODO
+**Etiquetas:** historia, frontend · **Estimación:** S
 
 **Criterios de aceptación:**
 
-- [ ] TODO
+- [ ] Dado que estoy en la parte inferior del portafolio, cuando veo el final de la página, entonces encuentro un botón «Volver arriba».
+- [ ] Dado que estoy en la sección Contacto, cuando hago clic en «Volver arriba», entonces regreso al inicio de la página.
+- [ ] Dado que abro el portafolio desde el celular, cuando uso «Volver arriba», entonces puedo regresar al inicio sin desplazarme manualmente.
 
-**Issue:** #
+**Issue:** #9
