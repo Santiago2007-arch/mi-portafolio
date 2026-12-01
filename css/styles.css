@@ -134,3 +134,7 @@ html { scroll-behavior: smooth; }
   .tarjeta { min-width: 0; overflow-wrap: anywhere; }
   .contacto { overflow-wrap: anywhere; }
 }
+
+.volver-contenedor { text-align: center; padding: 1rem; }
+.volver-arriba { display: inline-block; padding: .7rem 1.1rem; border-radius: .6rem; background: var(--acento); color: #fff; text-decoration: none; font-weight: 700; }
+.volver-arriba:hover, .volver-arriba:focus-visible { outline: 2px solid var(--verde); outline-offset: 3px; }
