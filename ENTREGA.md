@@ -3,7 +3,7 @@
 - **Nombre completo:** Santiago Vélez Valencia
 - **Usuario de GitHub:** Santiago2007-arch
 - **Repositorio:** https://github.com/Santiago2007-arch/mi-portafolio
-- **Tablero (GitHub Projects):** Pendiente de confirmar la URL pública del tablero Portafolio.
+- **Tablero (GitHub Projects):** https://github.com/users/Santiago2007-arch/projects/1
 - **Issue del bug (reto):** #8
 - **Historia propia (HU-06):** #9
 
